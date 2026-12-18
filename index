@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head> 
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title>Thailand Facility Explorer</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <main>
+        <header>
+        <h1>Thailand Facility Explorer</h1>
+        <h3 style="color: #6f9f9c;">This is a semester-long term project, we will explore schools and hospitals in Thailand from this page.</h3>
+        <img src="images/Thailand_adm_location_map.svg" alt="Map of Thailand showing provincial boundaries" width="100" height="200">
+        </header>
+        <nav>
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#schools">Schools</a></li>
+                <li><a href="#hospitals">Hospitals</a></li>
+                <li><a href="#summary">Summary</a></li>
+            </ul>
+        </nav>
+
+        <section id="overview">
+            <h2>Overview</h2>
+            <img src="images/kmitl.jpg" alt="KMITL" width="100" height="100">
+            <p>
+                This is the university I am studying.
+            </p>
+            <p>
+                I don't recommend this university.
+            </p>
+        </section>
+        <section id="schools">
+            <h2>Schools</h2>
+            <ul>
+                <li>
+                    Mahidol Wittayanusorn School
+                <ul>
+                    <li>Province: Bangkok</li>
+                    <li>District: Phutthamonthon</li>
+                    <li>Type: Senior High School</li>
+                </ul>
+                </li>
+
+                <li>
+                    Bangkok Patana School
+                </li>
+                <ul>
+                    <li>Province: Bangkok</li>
+                    <li>District: Bang Na</li>
+                    <li>Type: International School</li>
+                </ul>
+
+                <li>
+                    NIST International School
+                </li>
+                <ul>
+                    <li>Province: Bangkok</li>
+                    <li>District: Watthana</li>
+                    <li>Type: International School</li>
+                </ul>
+
+                <li>
+                    Harrow International School Bangkok
+                </li>
+                <ul>
+                    <li>Province: Bangkok</li>
+                    <li>District: Don Mueang</li>
+                    <li>Type: International School</li>
+                </ul>
+
+                <li>
+                    Suankularb Wittayalai School
+                </li>
+                <ul>
+                    <li>Province: Bangkok</li>
+                    <li>District: Bang Na</li>
+                    <li>Type: Boys' High School</li>
+                </ul>
+
+            </ul>
+        </section>
+
+        <section id="hospitals">
+            <h2>Hospitals</h2>
+
+            <dl>
+                <dt>Bangkok Hospital</dt>
+                    <dd>
+                        A public hospital located in Bang Kapi, Huai Khwang.
+                    </dd>
+            </dl>
+
+            <dl>
+                <dt>King Chulalongkorn Memorial Hospital</dt>
+                    <dd>
+                        A University hospital located in 1873 Rama IV Rd, Pathum Wan.
+                    </dd>
+            </dl>
+
+            <dl>
+                <dt>Samitivej Sukhumvit Hospital</dt>
+                    <dd>
+                        A private hospital located in 133 Sukhumvit 49, Khlong Tan Nuea, Watthana.
+                    </dd>
+            </dl>
+            
+        </section>
+
+            
+            <table border="1">
+                <caption>Example Facility Data</caption>
+                <thead>
+                <tr>
+                    <th scope="col">Facility Type</th>
+                    <th scope="col">Number of Facilities</th>
+                    <th scope="col">Province</th>
+                    <th scope="col">Location Accuracy</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>Schools</td>
+                    <td>5</td>
+                    <td>Bangkok</td>
+                    <td>Exact coordinates</td>
+                </tr>
+                <tr>
+                    <td>Hospitals</td>
+                    <td>3</td>
+                    <td>Bangkok</td>
+                    <td>Subdistrict only</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <section id="summary">
+        <details>
+            <summary>How accurate are the locations?</summary>
+        <p>
+            School records contain precise latitude and longitude
+            coordinates.
+            Hospital records currently contain only subdistrict
+            information.
+        </p>
+        </details>
+        </section>
+        <footer>
+            <p>Created by Theint No No Aung, 68011567,
+                Web Development, 2026
+            </p>
+ 
+        </footer>
+        </main>
+    </body>
+</html>
