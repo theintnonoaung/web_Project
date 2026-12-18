@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Directory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1 id="pageTitle">School Directory</h1>
+    <div class="controls">
+        <input id="searchInput"
+            type="text"
+            placeholder="Search school name">
+        <button id="searchButton">Search</button>
+        <button id="resetButton">Reset</button>
+    </div>
+    <select id="provinceFilter">
+        <option value="">All provinces</option>
+        <option value="Bangkok">Bangkok</option>
+        <option value="Chiang Mai">Chiang Mai</option>
+        <option value="Phuket">Phuket</option>
+        <option value="Khon Kaen">Khon Kaen</option>
+    </select>
+    <p id="resultCount"></p>
+    <div id="schoolList"></div>
+
+ </main>
+    <script src="main.js"></script>
+</body>
+</html>
